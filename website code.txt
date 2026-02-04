@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[YOUR BRAND] | Social Media Systems for Consistent Growth</title>
+  <meta name="description" content="Turn one shoot into weeks of optimized social content. Posting, repurposing, scheduling, and performance reporting—done for you." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://awalkerfilm.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="[Awalkerfilm] | Social Media Systems for Consistent Growth" />
+  <meta property="og:description" content="Turn one shoot into weeks of optimized social content. Done-for-you posting, repurposing, scheduling, and reporting." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alwalkerfilm.com/" />
+  <meta property="og:image" content="https://awalkerfilm.com/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="[Awalkerfilm] | Social Media Systems for Consistent Growth" />
+  <meta name="twitter:description" content="Turn one shoot into weeks of optimized social content. Done-for-you posting, repurposing, scheduling, and reporting." />
+  <meta name="twitter:image" content="https://awalkerfilm.com/og-image.jpg" />
+
+  <!-- LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "[AwalkerFilm]",
+    "areaServed": "[Nashville], TN",
+    "telephone": "[916-580-9276]",
+    "email": "[awalkerfilm@gmail.com]",
+    "url": "https://awalkerfilm.com",
+    "sameAs": ["https://instagram.com/awalkerfilm", "https://www.linkedin.com/in/awalkerfilm/"],
+    "description": "Social media management and content systems: repurposing, scheduling, optimization, and reporting."
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --panel:#101827;
+      --panel2:#0f172a;
+      --text:#e5e7eb;
+      --muted:#9ca3af;
+      --line:rgba(255,255,255,.10);
+      --brand:#60a5fa;
+      --brand2:#22c55e;
+      --warn:#fbbf24;
+      --shadow: 0 10px 25px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1120px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background: radial-gradient(1200px 700px at 20% -10%, rgba(96,165,250,.25), transparent 60%),
+                  radial-gradient(900px 600px at 90% 10%, rgba(34,197,94,.18), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 20px;}
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,15,23,.75);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+    }
+    .brand{
+      display:flex; gap:10px; align-items:center; text-decoration:none;
+    }
+    .logo{
+      width:34px; height:34px; border-radius:10px;
+      background: linear-gradient(135deg, rgba(96,165,250,.9), rgba(34,197,94,.85));
+      box-shadow: 0 8px 18px rgba(0,0,0,.35);
+    }
+    .brand span{font-weight:700; letter-spacing:.2px}
+    .nav-links{
+      display:flex; gap:18px; align-items:center;
+    }
+    .nav-links a{
+      text-decoration:none; color:var(--muted); font-weight:600; font-size:14px;
+      padding:8px 10px; border-radius:10px;
+    }
+    .nav-links a:hover{color:var(--text); background: rgba(255,255,255,.06)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px; text-decoration:none; font-weight:700;
+      padding:12px 14px; border-radius:14px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.06);
+      color:var(--text);
+      box-shadow:none;
+      transition: transform .08s ease, background .12s ease, border-color .12s ease;
+      cursor:pointer;
+    }
+    .btn:hover{background: rgba(255,255,255,.09); border-color: rgba(255,255,255,.18)}
+    .btn:active{transform: translateY(1px)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(96,165,250,.95), rgba(34,197,94,.85));
+      border-color: transparent;
+      color:#06101c;
+    }
+    .btn.primary:hover{filter:brightness(1.05)}
+    .btn.small{padding:10px 12px; border-radius:12px; font-size:14px}
+
+    header.hero{
+      padding:68px 0 38px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap:26px;
+      align-items:stretch;
+    }
+    .kicker{
+      color: var(--muted);
+      font-weight:700;
+      letter-spacing:.6px;
+      text-transform:uppercase;
+      font-size:12px;
+    }
+    h1{
+      margin:10px 0 10px;
+      font-size:48px;
+      letter-spacing:-.6px;
+      line-height:1.05;
+    }
+    .sub{
+      color:var(--muted);
+      font-size:18px;
+      max-width:48ch;
+      margin:12px 0 20px;
+    }
+    .hero-actions{display:flex; gap:12px; flex-wrap:wrap}
+    .trust{
+      margin-top:18px; color:var(--muted); font-size:14px;
+      display:flex; gap:18px; flex-wrap:wrap;
+    }
+    .trust b{color:var(--text)}
+    .card{
+      background: linear-gradient(180deg, rgba(16,24,39,.92), rgba(15,23,42,.88));
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    .mini-grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:12px;
+    }
+    .metric{
+      display:flex; gap:12px; align-items:flex-start;
+      padding:14px; border-radius: 16px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08);
+    }
+    .dot{
+      width:10px; height:10px; border-radius:99px; margin-top:6px;
+      background: var(--brand);
+      box-shadow: 0 0 0 6px rgba(96,165,250,.12);
+      flex:0 0 auto;
+    }
+    .metric h3{margin:0; font-size:14px}
+    .metric p{margin:3px 0 0; color:var(--muted); font-size:13px}
+
+    section{padding:52px 0}
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      margin-bottom:16px;
+    }
+    .section-title h2{margin:0; font-size:28px; letter-spacing:-.2px}
+    .section-title p{margin:0; color:var(--muted); max-width:70ch}
+
+    .grid-3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .tile{
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+    }
+    .tile h3{margin:0 0 8px; font-size:16px}
+    .tile p{margin:0; color:var(--muted); font-size:14px}
+    .tile ul{margin:10px 0 0; padding-left:18px; color:var(--muted); font-size:14px}
+    .tile li{margin:6px 0}
+
+    .steps{
+      counter-reset: step;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .step{
+      position:relative;
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      overflow:hidden;
+    }
+    .step:before{
+      counter-increment: step;
+      content: counter(step);
+      position:absolute;
+      right:14px; top:10px;
+      font-weight:900;
+      font-size:44px;
+      color: rgba(255,255,255,.08);
+      letter-spacing:-2px;
+    }
+    .step h3{margin:0 0 6px}
+    .step p{margin:0; color:var(--muted); font-size:14px}
+
+    .pricing{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .price{
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      display:flex; flex-direction:column; gap:12px;
+      min-height: 360px;
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:6px 10px; border-radius: 999px;
+      background: rgba(96,165,250,.12);
+      border:1px solid rgba(96,165,250,.22);
+      color: #cfe7ff;
+      font-weight:800;
+      font-size:12px;
+      width:max-content;
+    }
+    .price h3{margin:6px 0 0; font-size:18px}
+    .price .desc{margin:0; color:var(--muted); font-size:14px}
+    .price .range{
+      margin:8px 0 0;
+      font-size:22px;
+      font-weight:900;
+      letter-spacing:-.4px;
+    }
+    .price .range span{color:var(--muted); font-weight:700; font-size:12px; margin-left:8px}
+    .features{margin:0; padding-left:18px; color:var(--muted); font-size:14px}
+    .features li{margin:7px 0}
+    .price .spacer{flex:1}
+    .price .foot{color:var(--muted); font-size:12px; margin:0}
+
+    .faq details{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding:14px 16px;
+      margin:10px 0;
+    }
+    .faq summary{
+      cursor:pointer;
+      font-weight:800;
+    }
+    .faq p{color:var(--muted); margin:10px 0 0; font-size:14px}
+
+    .cta{
+      padding:26px;
+      border-radius: var(--radius);
+      border:1px solid rgba(255,255,255,.14);
+      background: linear-gradient(135deg, rgba(96,165,250,.18), rgba(34,197,94,.12));
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+    .cta h3{margin:0; font-size:18px}
+    .cta p{margin:6px 0 0; color:var(--muted); max-width:70ch}
+
+    footer{
+      padding:30px 0 46px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+    }
+    footer .footgrid{
+      display:flex; align-items:flex-start; justify-content:space-between; gap:18px; flex-wrap:wrap;
+    }
+    .small{font-size:13px}
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;}
+    .pillrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+    .pill{
+      padding:8px 10px;
+      border-radius: 999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      h1{font-size:40px}
+      .hero-grid{grid-template-columns:1fr; }
+      .grid-3,.steps,.pricing{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .nav-links{display:none}
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <div class="nav-inner">
+        <a class="brand" href="#top">
+          <div class="logo" aria-hidden="true"></div>
+          <span>[YOUR BRAND]</span>
+        </a>
+        <div class="nav-links" aria-label="Primary">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#pricing">Packages</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="btn primary small" href="[CALENDLY LINK]" target="_blank" rel="noopener">Book a Strategy Call</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">Nashville-first • Done-for-you social systems</div>
+          <h1>Turn one shoot into weeks of optimized social content.</h1>
+          <p class="sub">
+            We run the distribution engine: repurposing, captions, scheduling, and performance reporting—so you post consistently
+            without hiring in-house.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="[CALENDLY LINK]" target="_blank" rel="noopener">Book a Strategy Call</a>
+            <a class="btn" href="#pricing">See Packages</a>
+            <a class="btn" href="#services">What We Do</a>
+          </div>
+          <div class="trust">
+            <div><b>Built for:</b> small–mid businesses</div>
+            <div><b>Focus:</b> consistency + performance</div>
+            <div><b>Output:</b> daily-ready content pipeline</div>
+          </div>
+
+          <div class="pillrow" aria-label="Industries">
+            <div class="pill">Hospitality</div>
+            <div class="pill">Real Estate</div>
+            <div class="pill">Fitness</div>
+            <div class="pill">Clinics</div>
+            <div class="pill">Contractors</div>
+            <div class="pill">Founders</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="mini-grid">
+            <div class="metric">
+              <div class="dot"></div>
+              <div>
+                <h3>Distribution is the bottleneck</h3>
+                <p>Most brands don’t fail because content is bad. They fail because posting breaks down.</p>
+              </div>
+            </div>
+            <div class="metric">
+              <div class="dot" style="background:var(--brand2); box-shadow: 0 0 0 6px rgba(34,197,94,.12)"></div>
+              <div>
+                <h3>Repurposing = margin</h3>
+                <p>We convert one asset into platform-native posts that actually look and perform correctly.</p>
+              </div>
+            </div>
+            <div class="metric">
+              <div class="dot" style="background:var(--warn); box-shadow: 0 0 0 6px rgba(251,191,36,.12)"></div>
+              <div>
+                <h3>Reporting that answers “what now?”</h3>
+                <p>Clear insights, not charts. We identify what worked and what to repeat next.</p>
+              </div>
+            </div>
+            <div class="tile" style="margin-top:4px">
+              <h3>Fast start</h3>
+              <p>Have content already? We can build your first 14 days of scheduled posts quickly once assets are in.</p>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <a class="btn small" href="#contact">Get a quote</a>
+                <a class="btn small" href="#process">See the process</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-title">
+        <h2>What we do</h2>
+        <p>We build a repeatable content system that produces consistent output and improves through iteration.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="tile">
+          <h3>Repurposing & editing</h3>
+          <p>Turn long-form footage, raw dumps, or phone videos into platform-native short-form.</p>
+          <ul>
+            <li>Clips, framing, captions</li>
+            <li>Format for Reels / TikTok / Shorts</li>
+            <li>Batch production for consistency</li>
+          </ul>
+        </div>
+        <div class="tile">
+          <h3>Posting & scheduling</h3>
+          <p>Scheduling across platforms with cadence enforcement so content doesn’t stall.</p>
+          <ul>
+            <li>Calendar-based scheduling</li>
+            <li>Best-time posting windows</li>
+            <li>Evergreen recycling (optional)</li>
+          </ul>
+        </div>
+        <div class="tile">
+          <h3>Performance reporting</h3>
+          <p>Plain-English insights that tell you what to repeat, what to cut, and what to test next.</p>
+          <ul>
+            <li>Weekly insights (Growth+)</li>
+            <li>Monthly optimization recommendations</li>
+            <li>Theme + format attribution</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:14px" class="grid-2">
+        <div class="tile">
+          <h3>Optional: Filming (premium)</h3>
+          <p>Professional capture when you need it. Filming is positioned as premium fuel for the system.</p>
+          <ul>
+            <li>Half-day / Full-day shoot blocks</li>
+            <li>Shot list + content plan</li>
+            <li>Batch capture for 30–60 assets</li>
+          </ul>
+        </div>
+        <div class="tile">
+          <h3>Optional: Community oversight</h3>
+          <p>We filter spam and draft replies. Anything sales-sensitive stays human-approved.</p>
+          <ul>
+            <li>Comment triage</li>
+            <li>Basic FAQ replies</li>
+            <li>Escalation rules</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:18px" class="cta">
+        <div>
+          <h3>Not sure where to start?</h3>
+          <p>We’ll tell you bluntly if you’re ready for this or if you should fix fundamentals first.</p>
+        </div>
+        <a class="btn primary" href="[CALENDLY LINK]" target="_blank" rel="noopener">Book a Strategy Call</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-title">
+        <h2>How it works</h2>
+        <p>Simple, repeatable, and designed to scale without you managing every post manually.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>Content in</h3>
+          <p>You provide footage—or we film. We collect assets, goals, and voice rules once.</p>
+        </div>
+        <div class="step">
+          <h3>Repurpose + optimize</h3>
+          <p>We generate clip candidates, add captions, write platform-native copy, and QA.</p>
+        </div>
+        <div class="step">
+          <h3>Schedule + iterate</h3>
+          <p>We schedule ahead, monitor performance, then double down on what’s working.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:14px" class="grid-2">
+        <div class="tile">
+          <h3>What you handle</h3>
+          <ul>
+            <li>Provide content (or book filming)</li>
+            <li>Approve if you want approval (optional)</li>
+            <li>Operate the business</li>
+          </ul>
+        </div>
+        <div class="tile">
+          <h3>What we handle</h3>
+          <ul>
+            <li>Editing + repurposing</li>
+            <li>Captions, hooks, formatting</li>
+            <li>Scheduling and reporting</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-title">
+        <h2>Packages</h2>
+        <p>Built to fit how Nashville businesses actually buy. Pricing is finalized after a quick fit call.</p>
+      </div>
+
+      <div class="pricing">
+        <div class="price">
+          <div class="badge">Consistency</div>
+          <h3>Stay active and professional</h3>
+          <p class="desc">For businesses that need reliable posting without a full content team.</p>
+          <div class="range">$900–$1,500 <span>/ month</span></div>
+          <ul class="features">
+            <li>3 posts/week (12/month)</li>
+            <li>Captions + hashtags</li>
+            <li>Scheduling (up to 2 platforms)</li>
+            <li>Monthly performance summary</li>
+          </ul>
+          <div class="spacer"></div>
+          <p class="foot">Best for: local services, small retail, solo operators.</p>
+          <a class="btn" href="#contact">Request quote</a>
+        </div>
+
+        <div class="price" style="background: linear-gradient(180deg, rgba(96,165,250,.13), rgba(255,255,255,.04)); border-color: rgba(96,165,250,.25)">
+          <div class="badge" style="background: rgba(34,197,94,.12); border-color: rgba(34,197,94,.22)">Growth</div>
+          <h3>Turn content into momentum</h3>
+          <p class="desc">Daily posting and repurposing that converts your content into consistent output.</p>
+          <div class="range">$2,000–$3,500 <span>/ month</span></div>
+          <ul class="features">
+            <li>Daily posting (20–30/month)</li>
+            <li>Repurposing from provided content</li>
+            <li>Platform-specific hooks + captions</li>
+            <li>Weekly insights + monthly optimizations</li>
+          </ul>
+          <div class="spacer"></div>
+          <p class="foot">Best for: hospitality, real estate, fitness, clinics, contractors.</p>
+          <a class="btn primary" href="[CALENDLY LINK]" target="_blank" rel="noopener">Book fit call</a>
+        </div>
+
+        <div class="price">
+          <div class="badge" style="background: rgba(251,191,36,.10); border-color: rgba(251,191,36,.22); color:#ffe6a8">Authority</div>
+          <h3>Dominate your category</h3>
+          <p class="desc">Filming + daily distribution + strategy for brands that want market leadership.</p>
+          <div class="range">$4,500–$7,500+ <span>/ month</span></div>
+          <ul class="features">
+            <li>Monthly or quarterly filming blocks</li>
+            <li>30–60 assets/month (typical)</li>
+            <li>Daily posting across platforms</li>
+            <li>Trend-aware content strategy</li>
+          </ul>
+          <div class="spacer"></div>
+          <p class="foot">Best for: founders, multi-location, personal brands, premium services.</p>
+          <a class="btn" href="#contact">Request quote</a>
+        </div>
+      </div>
+
+      <div style="margin-top:14px" class="tile">
+        <h3>Filming add-ons (premium)</h3>
+        <p>Half-day: $1,500–$2,500 • Full-day: $3,000–$5,000. Final scope depends on locations, talent, and deliverables.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-title">
+        <h2>FAQ</h2>
+        <p>Short answers. No hype.</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Can we do this if we don’t have a ton of content?</summary>
+          <p>Yes, but you need a consistent way to generate content. If you’re not filming regularly, we’ll recommend a lightweight capture plan or a monthly shoot block.</p>
+        </details>
+        <details>
+          <summary>Do you guarantee growth?</summary>
+          <p>No. We guarantee process: consistent output, platform-native optimization, and performance-driven iteration. Growth depends on offer, market, and execution consistency.</p>
+        </details>
+        <details>
+          <summary>Do we have to approve every post?</summary>
+          <p>Optional. Approval slows output. Most clients approve the first batch, then move to a “post unless flagged” workflow.</p>
+        </details>
+        <details>
+          <summary>What platforms do you support?</summary>
+          <p>Typically Instagram, TikTok, YouTube Shorts, Facebook, and LinkedIn. We’ll recommend a platform mix based on your audience and offer.</p>
+        </details>
+        <details>
+          <summary>What do you need from us to start?</summary>
+          <p>Brand voice rules, goal (visibility/leads/authority), access to content, and scheduling permissions. If we’re filming, we’ll also need a shot list approval.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-title">
+        <h2>Contact</h2>
+        <p>Book a fit call or send a message. If you’re not a fit, we’ll tell you fast.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="tile">
+          <h3>Book a strategy call</h3>
+          <p>Use the link below to pick a time.</p>
+          <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="[CALENDLY LINK]" target="_blank" rel="noopener">Open scheduling</a>
+            <a class="btn" href="mailto:[EMAIL]?subject=Social%20Media%20System%20Inquiry">Email us</a>
+          </div>
+          <p class="small" style="margin-top:12px">Email: <span class="mono">[EMAIL]</span><br/>Phone: <span class="mono">[PHONE]</span><br/>Service area: <span class="mono">[CITY], TN</span></p>
+        </div>
+
+        <div class="tile">
+          <h3>Send a message</h3>
+          <p class="small">This form uses an email handler placeholder. Options are listed below the form.</p>
+
+          <!-- Simple form (requires a form backend). See notes under the form. -->
+          <form id="leadForm" method="post" action="#" onsubmit="return handleForm(event)">
+            <div style="display:grid; gap:10px; margin-top:10px">
+              <input required name="name" placeholder="Name" style="padding:12px 12px; border-radius:12px; border:1px solid var(--line); background: rgba(255,255,255,.03); color:var(--text)" />
+              <input required name="email" type="email" placeholder="Email" style="padding:12px 12px; border-radius:12px; border:1px solid var(--line); background: rgba(255,255,255,.03); color:var(--text)" />
+              <input name="business" placeholder="Business name" style="padding:12px 12px; border-radius:12px; border:1px solid var(--line); background: rgba(255,255,255,.03); color:var(--text)" />
+              <select name="goal" style="padding:12px 12px; border-radius:12px; border:1px solid var(--line); background: rgba(255,255,255,.03); color:var(--text)">
+                <option value="Visibility">Primary goal: Visibility</option>
+                <option value="Leads">Primary goal: Leads</option>
+                <option value="Authority">Primary goal: Authority</option>
+              </select>
+              <textarea name="message" rows="4" placeholder="What are you trying to accomplish?" style="padding:12px 12px; border-radius:12px; border:1px solid var(--line); background: rgba(255,255,255,.03); color:var(--text)"></textarea>
+              <button class="btn primary" type="submit">Send</button>
+              <div id="formStatus" class="small" style="color:var(--muted)"></div>
+            </div>
+          </form>
+
+          <div class="small" style="margin-top:12px; color:var(--muted)">
+            Form options:
+            <ul>
+              <li>Fastest: replace form with a simple <span class="mono">mailto:</span> link.</li>
+              <li>Good: use Formspree (external) for email delivery.</li>
+              <li>Cloudflare-native: use a Cloudflare Worker or Pages Function to send to email (MailChannels or API provider).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:14px" class="cta">
+        <div>
+          <h3>Want this built out into multiple pages?</h3>
+          <p>We can split this into Home / Services / Case Studies / Contact and add a blog for SEO. Start with this to launch fast.</p>
+        </div>
+        <a class="btn" href="#top">Back to top</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footgrid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px">
+            <div class="logo" aria-hidden="true"></div>
+            <div style="font-weight:800">[YOUR BRAND]</div>
+          </div>
+          <div class="small" style="margin-top:8px">
+            Social media systems: repurposing, scheduling, optimization, reporting.
+          </div>
+          <div class="small" style="margin-top:10px">
+            © <span id="year"></span> [YOUR BRAND]. All rights reserved.
+          </div>
+        </div>
+
+        <div class="small">
+          <div style="font-weight:800; color:var(--text)">Contact</div>
+          <div style="margin-top:8px">Email: <span class="mono">[awalkerfilm@gmai.com]</span></div>
+          <div>Phone: <span class="mono">[916-580-9276]</span></div>
+          <div>Location: <span class="mono">[Nashville], TN</span></div>
+          <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn small" href="[CALENDLY LINK]" target="_blank" rel="noopener">Book a call</a>
+            <a class="btn small" href="mailto:[Awalkerfilm@gmail.com]?subject=Social%20Media%20System%20Inquiry">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Placeholder handler so the form doesn't look broken.
+    // Replace with a real backend (Formspree) or Cloudflare Worker/Function.
+    function handleForm(e){
+      e.preventDefault();
+      const status = document.getElementById("formStatus");
+      status.textContent = "Form backend not connected yet. Use the booking link or email above, or connect a form handler.";
+      return false;
+    }
+  </script>
+</body>
+</html>
